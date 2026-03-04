@@ -1,0 +1,5 @@
+{
+  "name": "Meera_Lens",
+  "description": "Turn any image into editable text instantly using AI-powered OCR.",
+  "requestFramePermissions": ["camera"]
+}
